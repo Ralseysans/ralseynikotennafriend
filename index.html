@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1225</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="field">
+            <label>Шапка:</label>
+            <input id="header" type="text" placeholder="D5 A3 D2">
+        </div>
+
+        <div class="field" id="knife-field" style="display: none;">
+            <label>Нож?</label>
+            <input id="knife" type="text" placeholder="G7 G6 G5">
+        </div>
+
+        <button id="submit">ОТПРАВИТЬ</button>
+
+        <p id="message"></p>
+
+        <a id="download" href="files/1225.zip"
+           download="1225.zip" style="display: none;">
+            <button>СКАЧАТЬ</button>
+        </a>
+
+    </div>
+
+    <div class="secret">
+        льл ёоцдйз<br>
+        е body/container/knife-field фхлоя block<br>
+    </div>
+
+    <script>
+        const headerCode =
+            "E1 D2 C2 D3 D4 D5 C6 D6 E7 E6 E5 E4 E3 E2";
+
+        const knifeCode =
+            "G7 G6 G5 G4 G3 F2 F3 F4 F5 F6 F7";
+
+        document.getElementById("submit").addEventListener("click", () => {
+
+            const header = document.getElementById("header").value.trim();
+            const knife = document.getElementById("knife").value.trim();
+
+            const download = document.getElementById("download");
+            const message = document.getElementById("message");
+
+            if (header === headerCode && knife === knifeCode) {
+                message.textContent = "";
+                download.style.display = "block";
+            } else {
+                message.textContent = "Непревосходно.";
+                download.style.display = "none";
+            }
+        });
+    </script>
+
+</body>
+</html>

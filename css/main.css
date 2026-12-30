@@ -1,0 +1,82 @@
+
+@font-face {
+    font-family: "Determination";
+    src: url("../fonts/DeterminationMonoRus.otf") format("opentype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: black;
+    color: white;
+    font-family: "Determination", monospace;
+    font-weight: 400;
+}
+
+.container {
+    width: 350px;
+    margin: 170px auto;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 22px;
+}
+
+input {
+    width: 100%;
+    height: 25px;
+    background: #222;
+    color: #aaa;
+    border: none;
+    outline: none;
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 16px;
+    padding: 2px 8px;
+}
+
+input::placeholder {
+    color: #666;
+}
+
+button {
+    font-family: inherit;
+    font-size: 17px;
+    color: black;
+    background: white;
+    border: none;
+    border-radius: 0;
+    padding: 6px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+button:active {
+    background: #ddd;
+}
+
+#message {
+    margin-top: 10px;
+    color: white;
+}
+
+#download {
+    margin-top: 15px;
+}
+
+.secret {
+    color: black;
+    font-family: inherit;
+    user-select: text;
+}
